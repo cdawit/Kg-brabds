@@ -1,0 +1,191 @@
+/* ==========================================================================
+   SHOP CATALOG TWO-COLUMN STRUCTURAL SYSTEM
+   ========================================================================== */
+.shop-catalog-layout {
+  max-width: 1600px;
+  margin: 40px auto;
+  padding: 0 40px;
+  display: flex;
+  gap: 60px; /* Elegant wide spatial gap between sidebar filter and layout products */
+}
+
+/* --- Left Filter Panel Styles --- */
+.shop-filters-sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 120px; /* Sticks cleanly below your sticky navigation header */
+  height: fit-content;
+}
+
+.shop-filter-section {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+
+.shop-filter-heading {
+  font-family: var(--font-premium);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--clr-text-main);
+  margin-bottom: 18px;
+}
+
+.shop-filter-list {
+  list-style: none;
+}
+
+.shop-filter-list li {
+  margin-bottom: 12px;
+}
+
+.shop-filter-link {
+  color: var(--clr-text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.2s ease;
+}
+
+.shop-filter-link:hover, 
+.shop-filter-link.active-filter {
+  color: var(--clr-brand);
+}
+
+/* Custom Minimalist Checkbox Elements */
+.shop-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--clr-text-muted);
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.shop-checkbox-label:hover {
+  color: var(--clr-text-main);
+}
+
+.shop-checkbox-label input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.custom-box {
+  height: 14px;
+  width: 14px;
+  background-color: var(--clr-surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  position: relative;
+  display: inline-block;
+}
+
+.shop-checkbox-label input:checked ~ .custom-box {
+  background-color: var(--clr-brand);
+  border-color: var(--clr-brand);
+}
+
+/* --- Interactive Sizing Boxes --- */
+.shop-size-grid {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.shop-size-box {
+  background-color: var(--clr-surface);
+  color: var(--clr-text-main);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 8px 14px;
+  font-family: var(--font-premium);
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.shop-size-box:hover {
+  border-color: var(--clr-text-main);
+}
+
+.shop-size-box.size-selected {
+  background-color: var(--clr-text-main);
+  color: var(--clr-bg);
+  border-color: var(--clr-text-main);
+}
+
+/* --- Right Side Product Arrangement Controls --- */
+.shop-catalog-main {
+  flex-grow: 1;
+}
+
+.shop-meta-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  padding-bottom: 15px;
+}
+
+.shop-count-status {
+  font-size: 13px;
+  color: var(--clr-text-muted);
+}
+
+.shop-sort-dropdown label {
+  font-size: 13px;
+  color: var(--clr-text-muted);
+  margin-right: 10px;
+}
+
+.shop-sort-dropdown select {
+  background-color: var(--clr-surface);
+  color: var(--clr-text-main);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 8px 16px;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+  border-radius: 0; /* Boxy avant-garde style look */
+}
+
+/* ==========================================================================
+   BREAKPOINTS & RESPONSIVE LAYOUT CONSTRAINTS
+   ========================================================================== */
+@media (max-width: 992px) {
+  .shop-catalog-layout {
+    flex-direction: column;
+    padding: 0 20px;
+    gap: 40px;
+  }
+  
+  .shop-filters-sidebar {
+    width: 100%;
+    position: relative;
+    top: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .shop-filter-section {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .shop-filters-sidebar {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}

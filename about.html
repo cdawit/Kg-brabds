@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story | KG BRANDS</title>
+  <!-- Link your exact index CSS file first, then our custom about layout extensions -->
+  <link rel="stylesheet" href="../index css.css">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <!-- Announcement Bar (Matches Home) -->
+  <div class="announcement-bar">
+    <p>What You See Is What You Get!</p>
+  </div>
+
+  <!-- Header & Navigation (Matches Home exactly) -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo">KG BRANDS</a>
+      <img src="img index/kg logo.pn" alt="" width="20%">
+      
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../shop/shop.html" class="nav-link">Shop</a></li>
+          <li><a href="../women/women.html" class="nav-link">Women</a></li>
+          <li><a href="../men/men.html" class="nav-link">Men</a></li>
+          <li><a href="../kids/kids.html" class="nav-link">Kids</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-utilities">
+        <a href="#" class="utility-icon" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </a>
+        <a href="#" class="utility-icon" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </a>
+        <a href="#" class="utility-icon cart-icon" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Cinematic Video Hero Section -->
+    <section class="about-hero">
+      <div class="video-container">
+        <!-- REPLACE 'about-video.mp4' WITH YOUR ACTUAL VIDEO FILE PATH -->
+        <video autoplay loop muted playsinline class="hero-video-asset">
+          <source src="video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+      </div>
+      
+      <div class="about-hero-content">
+        <span class="about-tag">THE MANIFESTO</span>
+        <h1 class="about-main-title">RAW TEXTURE.<br>PROGRESSIVE MIND.</h1>
+      </div>
+    </section>
+
+    <!-- Split Creative Showcase (Text + Image Side-by-Side) -->
+    <section class="about-split-showcase">
+      <div class="split-text-side">
+        <span class="section-tag">OUR ORIGIN</span>
+        <h2 class="split-heading">KG BRANDS Studio</h2>
+        <p class="about-paragraph">
+          Born out of a desire to challenge mainstream garment architecture, KG BRANDS operates at the intersection of progressive industrial silhouettes and pure streetwear heritage. We construct pieces for individuals who see clothing not just as a covering, but as an artifact of identity.
+        </p>
+        <p class="about-paragraph highlight-crimson">
+          "What you see is what you get" is more than a bar header—it is our absolute engineering principle. No filters, no false promises, just raw structure.
+        </p>
+      </div>
+
+      <div class="split-image-side">
+        <div class="about-img-frame">
+          <!-- REPLACE 'about-photo.jpg' WITH YOUR ACTUAL IMAGE FILE PATH -->
+          <img src="kg.png" alt="KG BRANDS Design Studio Asset" class="about-image-asset">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer (Matches Home) -->
+  <footer class="minimal-footer">
+    <p>&copy; 2026 DC Studio. Built for the progressive perspective.</p>
+  </footer>
+
+</body>
+</html>

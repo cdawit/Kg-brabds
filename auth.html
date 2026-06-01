@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Access | KG BRANDS</title>
+  <!-- Link your main index CSS, then our custom auth structure -->
+  <link rel="stylesheet" href="index css.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>What You See Is What You Get!</p>
+  </div>
+
+  <!-- Header & Navigation (Matches Home exactly) -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">KG BRANDS</a>
+      <img src="img index/kg logo.pn" alt="" width="20%">
+      
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop/shop.html" class="nav-link">Shop</a></li>
+          <li><a href="women/women.html" class="nav-link">Women</a></li>
+          <li><a href="men/men.html" class="nav-link">Men</a></li>
+          <li><a href="kids/kids.html" class="nav-link">Kids</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-utilities">
+        <a href="#" class="utility-icon" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </a>
+        <a href="auth.html" class="utility-icon" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </a>
+        <a href="#" class="utility-icon cart-icon" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Auth Screen Layout Container -->
+  <main class="auth-wrapper">
+    <div class="auth-container">
+      
+      <!-- Interface Toggles -->
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab-btn active" id="tab-signin" onclick="switchAuthMode('signin')">Sign In</button>
+        <button type="button" class="auth-tab-btn" id="tab-signup" onclick="switchAuthMode('signup')">Create Account</button>
+      </div>
+
+      <!-- Sign In Form Panel -->
+      <form id="form-signin" class="auth-form active-form" onsubmit="event.preventDefault();">
+        <div class="auth-header">
+          <h2>Welcome Back</h2>
+          <p>Access your curated profile & orders.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="signin-email">Email Address</label>
+          <input type="email" id="signin-email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <div class="label-row">
+            <label for="signin-password">Password</label>
+            <a href="#" class="forgot-password-link">Forgot?</a>
+          </div>
+          <input type="password" id="signin-password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="auth-submit-btn">Authorize Entry</button>
+      </form>
+
+      <!-- Sign Up Form Panel -->
+      <form id="form-signup" class="auth-form" onsubmit="event.preventDefault();">
+        <div class="auth-header">
+          <h2>Join the Ranks</h2>
+          <p>Register for exclusive early drops and tracking.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="signup-name">Full Name</label>
+          <input type="text" id="signup-name" placeholder="Dawit Captain" required>
+        </div>
+
+        <div class="form-group">
+          <label for="signup-email">Email Address</label>
+          <input type="email" id="signup-email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="signup-password">Password</label>
+          <input type="password" id="signup-password" placeholder="Create robust password" required>
+        </div>
+
+        <div class="form-group terms-checkbox">
+          <label class="shop-checkbox-label">
+            <input type="checkbox" required>
+            <span class="custom-box"></span> 
+            <span class="terms-text">I accept the terms of studio access</span>
+          </label>
+        </div>
+
+        <button type="submit" class="auth-submit-btn">Create Profile</button>
+      </form>
+
+    </div>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="minimal-footer">
+    <p>&copy; 2026 DC Studio. Built for the progressive perspective.</p>
+  </footer>
+
+  <!-- Clean toggle controller script -->
+  <script>
+    function switchAuthMode(mode) {
+      // Elements
+      const signInTab = document.getElementById('tab-signin');
+      const signUpTab = document.getElementById('tab-signup');
+      const signInForm = document.getElementById('form-signin');
+      const signUpForm = document.getElementById('form-signup');
+
+      if (mode === 'signin') {
+        signInTab.classList.add('active');
+        signUpTab.classList.remove('active');
+        signInForm.classList.add('active-form');
+        signUpForm.classList.remove('active-form');
+      } else {
+        signUpTab.classList.add('active');
+        signInTab.classList.remove('active');
+        signUpForm.classList.add('active-form');
+        signInForm.classList.remove('active-form');
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+/* ==========================================================================
+   MEN'S BRAND ARCHITECTURE EXTENSIONS
+   ========================================================================== */
+
+.category-hero-header {
+  max-width: 1600px;
+  margin: 60px auto 20px auto;
+  padding: 0 40px;
+  text-align: center;
+}
+
+.category-tag {
+  font-family: var(--font-premium);
+  font-size: 11px;
+  color: var(--clr-brand);
+  letter-spacing: 0.3em;
+  display: block;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.category-title {
+  font-family: var(--font-premium);
+  font-size: clamp(32px, 5vw, 55px);
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  margin-bottom: 15px;
+  color: var(--clr-text-main);
+}
+
+.category-subtitle {
+  font-size: 15px;
+  color: var(--clr-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.showcase-section {
+  margin: 40px auto 100px auto !important;
+}
+
+/* ==========================================================================
+   MOBILE SCALING ADJUSTMENTS
+   ========================================================================== */
+@media (max-width: 768px) {
+  .category-hero-header {
+    padding: 0 20px;
+    margin-top: 40px;
+  }
+}

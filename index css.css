@@ -1,0 +1,469 @@
+/* ==========================================================================
+   1. SYSTEM DESIGN TOKENS (Variables)
+   ========================================================================== */
+:root {
+  --clr-bg: #141312;          /* True Luxury deep obsidian charcoal */
+  --clr-surface: #1e1c1a;     /* Accent containers */
+  --clr-text-main: #f5f4f0;   /* Cream tone instead of blinding harsh white */
+  --clr-text-muted: #a3a09a;  /* Understated elegant text gray */
+  --clr-brand: #bd2a2a;       /* Signature deep raw crimson */
+  --font-premium: 'Courier New', Courier, monospace; /* Unique structural layout identity */
+}
+
+/* Global Foundations */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--clr-bg);
+  color: var(--clr-text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, sans-serif;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   2. SITE HEADERS & UTILITIES
+   ========================================================================== */
+.announcement-bar {
+  background-color: var(--clr-brand);
+  color: #fff;
+  text-align: center;
+  padding: 8px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.main-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(20, 19, 18, 0.85);
+  backdrop-filter: blur(12px); /* Glassmorphism aesthetic */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.header-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-logo {
+  font-family: var(--font-premium);
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--clr-text-main);
+  text-decoration: none;
+  letter-spacing: 0.2em;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+.nav-link {
+  color: var(--clr-text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 8px 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: var(--clr-text-main);
+}
+
+/* Modern luxury link hover slider bar */
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--clr-brand);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.nav-link:hover::after, .nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.header-utilities {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.utility-icon {
+  color: var(--clr-text-muted);
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.utility-icon:hover {
+  color: var(--clr-brand);
+}
+
+.cart-icon {
+  display: flex;
+  align-items: center;
+}
+
+.cart-count {
+  background-color: var(--clr-text-main);
+  color: var(--clr-bg);
+  font-size: 9px;
+  font-weight: bold;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -8px;
+  right: -10px;
+}
+
+/* ==========================================================================
+   3. EDITORIAL HERO COMPONENT
+   ========================================================================== */
+.hero-editorial {
+  position: relative;
+  height: 85vh;
+  margin: 20px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 60px;
+}
+
+.hero-image-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6) contrast(1.05);
+}
+
+.hero-overlay-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.hero-sub {
+  font-family: var(--font-premium);
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  color: var(--clr-brand);
+  font-weight: bold;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.hero-title {
+  font-size: clamp(40px, 6vw, 75px);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--clr-text-muted);
+  margin-bottom: 35px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.cta-luxury {
+  background-color: var(--clr-text-main);
+  color: var(--clr-bg);
+  padding: 18px 36px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.3s ease;
+}
+
+.cta-luxury:hover {
+  background-color: var(--clr-brand);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.cta-secondary {
+  color: var(--clr-text-main);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 4px;
+  transition: border-color 0.3s ease;
+}
+
+.cta-secondary:hover {
+  border-color: var(--clr-brand);
+}
+
+/* ==========================================================================
+   4. CURATED ASYMMETRIC GRID
+   ========================================================================== */
+.curated-collections, .showcase-section {
+  max-width: 1600px;
+  margin: 100px auto;
+  padding: 0 40px;
+}
+
+.section-header {
+  margin-bottom: 50px;
+}
+
+.section-tag {
+  font-family: var(--font-premium);
+  font-size: 11px;
+  color: var(--clr-brand);
+  letter-spacing: 0.25em;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Luxury Editorial Asymmetrical Grid Structure */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 40px;
+}
+
+.editorial-card {
+  position: relative;
+  background-color: var(--clr-surface);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Height Variations for Structural Asymmetry */
+.card-tall { grid-column: span 5; height: 650px; }
+.card-short { grid-column: span 7; height: 450px; margin-top: auto; }
+.card-medium { grid-column: span 12; height: 500px; margin-top: 20px; }
+
+.card-img-container {
+  width: 100%;
+  height: 80%;
+  overflow: hidden;
+}
+
+.card-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.editorial-card:hover .card-img-container img {
+  transform: scale(1.04);
+}
+
+.card-meta {
+  padding: 25px;
+  background-color: var(--clr-surface);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-meta h3 {
+  font-family: var(--font-premium);
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.abstract-link {
+  color: var(--clr-text-muted);
+  font-size: 13px;
+  text-decoration: none;
+  margin-top: 10px;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.abstract-link:hover {
+  color: var(--clr-brand);
+}
+
+/* ==========================================================================
+   5. PREMIUM PRODUCT ARTIFACT SHOWCASE
+   ========================================================================== */
+.luxury-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.luxury-product-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-visual {
+  position: relative;
+  background-color: #1a1918;
+  border-radius: 8px;
+  height: 420px;
+  overflow: hidden;
+}
+
+.product-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 9px;
+  font-family: var(--font-premium);
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 2px;
+  z-index: 5;
+}
+
+.special-edition {
+  background-color: var(--clr-brand);
+  color: white;
+}
+
+/* Clean slider overlay addition mechanism */
+.quick-buy-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(20, 19, 18, 0.9);
+  color: var(--clr-text-main);
+  border: none;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 20px;
+  cursor: pointer;
+  transform: translateY(100%);
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.luxury-product-item:hover .quick-buy-overlay {
+  transform: translateY(0);
+}
+
+.product-details {
+  padding-top: 20px;
+}
+
+.details-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+
+.item-title {
+  font-size: 16px;
+  font-weight: 500;
+  max-width: 75%;
+}
+
+.item-price {
+  font-family: var(--font-premium);
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.item-colorway {
+  font-size: 13px;
+  color: var(--clr-text-muted);
+}
+
+/* ==========================================================================
+   6. RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 992px) {
+  .editorial-grid { gap: 20px; }
+  .card-tall { grid-column: span 6; height: 500px; }
+  .card-short { grid-column: span 6; height: 500px; }
+  .card-medium { grid-column: span 12; height: 400px; }
+  .main-nav { display: none; } /* On simple drop screens, use burger layout */
+}
+
+@media (max-width: 576px) {
+  .header-container { padding: 15px 20px; }
+  .hero-editorial { padding: 30px; margin: 10px; }
+  .card-tall, .card-short { grid-column: span 12; height: 400px; }
+  .curated-collections, .showcase-section { padding: 0 20px; margin: 60px auto; }
+}
+
+.minimal-footer {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 12px;
+  color: var(--clr-text-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  margin-top: 100px;
+}

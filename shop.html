@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All | KG BRANDS</title>
+  <!-- Link your exact index CSS file first, then the shop layout extensions -->
+  <link rel="stylesheet" href="../index css.css">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <!-- Announcement Bar (Matches Home) -->
+  <div class="announcement-bar">
+    <p>What You See Is What You Get!</p>
+  </div>
+
+  <!-- Header & Navigation (Matches Home exactly) -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo">KG BRANDS</a>
+      <img src="../img index/kg logo.pn" alt="" width="20%">
+      
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link active">Shop</a></li>
+          <li><a href="../women/women.html" class="nav-link">Women</a></li>
+          <li><a href="#" class="nav-link">Men</a></li>
+          <li><a href="../kids/kids.html" class="nav-link">Kids</a></li>
+          <li><a href="../about us/about.html" class="nav-link">About US</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-utilities">
+        <a href="#" class="utility-icon" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </a>
+        <a href="#" class="utility-icon" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </a>
+        <a href="#" class="utility-icon cart-icon" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Catalog Space -->
+  <main class="shop-catalog-layout">
+    
+    <!-- Left Filtering Panel -->
+    <aside class="shop-filters-sidebar">
+      <div class="shop-filter-section">
+        <h3 class="shop-filter-heading">Collections</h3>
+        <ul class="shop-filter-list">
+          <li><a href="#" class="shop-filter-link active-filter">All Collections</a></li>
+          <li><a href="#" class="shop-filter-link">Drop 01 Essentials</a></li>
+          <li><a href="#" class="shop-filter-link">High-Demand Exclusives</a></li>
+        </ul>
+      </div>
+
+      <div class="shop-filter-section">
+        <h3 class="shop-filter-heading">Sizing Matrix</h3>
+        <div class="shop-size-grid">
+          <button type="button" class="shop-size-box">S</button>
+          <button type="button" class="shop-size-box size-selected">M</button>
+          <button type="button" class="shop-size-box">L</button>
+          <button type="button" class="shop-size-box">XL</button>
+        </div>
+      </div>
+
+      <div class="shop-filter-section">
+        <h3 class="shop-filter-heading">Price Tier</h3>
+        <ul class="shop-filter-list">
+          <li>
+            <label class="shop-checkbox-label">
+              <input type="checkbox"> <span class="custom-box"></span> Under 1000 ETB
+            </label>
+          </li>
+          <li>
+            <label class="shop-checkbox-label">
+              <input type="checkbox"> <span class="custom-box"></span> 1000 - 3000 ETB
+            </label>
+          </li>
+          <li>
+            <label class="shop-checkbox-label">
+              <input type="checkbox"> <span class="custom-box"></span> Over 3000 ETB
+            </label>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Right Side Grid Content -->
+    <section class="shop-catalog-main">
+      
+      <!-- Utility Sort Header -->
+      <div class="shop-meta-controls">
+        <span class="shop-count-status">Showing All Curated Artifacts</span>
+        <div class="shop-sort-dropdown">
+          <label for="catalog-sort">Sort View:</label>
+          <select id="catalog-sort">
+            <option>Featured Pieces</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Grid Layout built with your exact home components -->
+      <div class="luxury-product-grid">
+        
+        <!-- Item 1 (Kids) -->
+        <div class="luxury-product-item">
+          <div class="product-visual">
+            <span class="product-tag special-edition">LIMITED EDITION</span>
+            <img src="../kids/img/1.jpg" alt="Artifact 01">
+            <button class="quick-buy-overlay" type="button">Quick Add +</button>
+          </div>
+          <div class="product-details">
+            <div class="details-main">
+              <h4 class="item-title">Premium Oversized Youth Fit Hoodie</h4>
+              <span class="item-price">100.00 ETB</span>
+            </div>
+            <p class="item-colorway">Generation-KG Edition</p>
+          </div>
+        </div>
+
+        <!-- Item 2 (Women) -->
+        <div class="luxury-product-item">
+          <div class="product-visual">
+            <img src="../women/img/8.jpg" alt="Artifact 02">
+            <button class="quick-buy-overlay" type="button">Quick Add +</button>
+          </div>
+          <div class="product-details">
+            <div class="details-main">
+              <h4 class="item-title">Asymmetrical Heavy Knit Top</h4>
+              <span class="item-price">100.00 ETB</span>
+            </div>
+            <p class="item-colorway">Obsidian Charcoal Black</p>
+          </div>
+        </div>
+
+        <!-- Item 3 (Men) -->
+        <div class="luxury-product-item">
+          <div class="product-visual">
+            <img src="../men/img/5.jpg" alt="Artifact 03">
+            <button class="quick-buy-overlay" type="button">Quick Add +</button>
+          </div>
+          <div class="product-details">
+            <div class="details-main">
+              <h4 class="item-title">Avant-Garde Panel Utility Trouser</h4>
+              <span class="item-price">100.00 ETB</span>
+            </div>
+            <p class="item-colorway">Raw Industrial Gray</p>
+          </div>
+        </div>
+
+        <!-- Item 4 (Women Alternate) -->
+        <div class="luxury-product-item">
+          <div class="product-visual">
+            <img src="../women/img/4.jpg" alt="Artifact 04">
+            <button class="quick-buy-overlay" type="button">Quick Add +</button>
+          </div>
+          <div class="product-details">
+            <div class="details-main">
+              <h4 class="item-title">Minimalist Structured Blazer Jacket</h4>
+              <span class="item-price">100.00 ETB</span>
+            </div>
+            <p class="item-colorway">Tailored Cream White</p>
+          </div>
+        </div>
+
+        <!-- Item 5 (Kids Alternate) -->
+        <div class="luxury-product-item">
+          <div class="product-visual">
+            <img src="../kids/img/7.jpg" alt="Artifact 05">
+            <button class="quick-buy-overlay" type="button">Quick Add +</button>
+          </div>
+          <div class="product-details">
+            <div class="details-main">
+              <h4 class="item-title">Signature Fleece Track Set</h4>
+              <span class="item-price">100.00 ETB</span>
+            </div>
+            <p class="item-colorway">Crimson Accents</p>
+          </div>
+        </div>
+
+        <!-- Item 6 (Men Alternate) -->
+        <div class="luxury-product-item">
+          <div class="product-visual">
+            <img src="../men/img/IMG_0288.jpg" alt="Artifact 06">
+            <button class="quick-buy-overlay" type="button">Quick Add +</button>
+          </div>
+          <div class="product-details">
+            <div class="details-main">
+              <h4 class="item-title">Drop-Shoulder Boxy Luxury Tee</h4>
+              <span class="item-price">100.00 ETB</span>
+            </div>
+            <p class="item-colorway">Vintage Washed Earth</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer (Matches Home) -->
+  <footer class="minimal-footer">
+    <p>&copy; 2026 DC Studio. Built for the progressive perspective.</p>
+  </footer>
+
+</body>
+</html>
